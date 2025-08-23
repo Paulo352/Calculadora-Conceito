@@ -11,10 +11,9 @@ document.getElementById('calc-form').addEventListener('submit', function(e){
   
   let conceito = '';
   if(nota >= 9) conceito = 'A';
-  else if(nota >= 8) conceito = 'B';
-  else if(nota >= 7) conceito = 'C';
-  else if(nota >= 6) conceito = 'D';
-  else conceito = 'E';
+  else if(nota >= 7) conceito = 'B';
+  else if(nota >= 5) conceito = 'C';
+  else conceito = 'D';
   
   resultado.textContent = `Sua nota: ${nota.toFixed(1)} → Conceito: ${conceito}`;
   resultado.style.color = '#fff';

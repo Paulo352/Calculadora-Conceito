@@ -1,6 +1,6 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: linear-gradient(160deg, #1e3c72, #2a5298);
+  background: linear-gradient(160deg, #283e51, #485563);
   color: #fff;
   display: flex;
   justify-content: center;
@@ -10,7 +10,7 @@ body {
 }
 
 .app {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.08);
   padding: 20px 30px;
   border-radius: 16px;
   backdrop-filter: blur(6px);
@@ -41,7 +41,7 @@ input {
 }
 
 button {
-  background: #4CAF50;
+  background: #007BFF;
   color: white;
   border: none;
   padding: 10px;
@@ -52,7 +52,7 @@ button {
 }
 
 button:hover {
-  background: #45a049;
+  background: #0056b3;
 }
 
 .resultado {
